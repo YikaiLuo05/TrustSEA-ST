@@ -140,17 +140,3 @@ python scripts/run_external_revision_checkpoint.py --help
 python scripts/test_revision_protocol.py
 python scripts/test_external_bc_protocol.py
 ```
-
-## Citation
-
-If you find this code useful in your research, please consider citing our work:
-
-```bibtex
-@article{zhang2026trustseast,
-  title={TrustSEA-ST: Target-Conditioned Spatial Evidence Correction for H\&E-Based Virtual Spatial Transcriptomics},
-  author={Zhang, Peng and Luo, Yikai and Zhang, Jiarui and Shan, Hongming and Wang, Wenjian},
-  journal={IEEE Transactions on Medical Imaging},
-  year={2026},
-  note={Under review}
-}
-```

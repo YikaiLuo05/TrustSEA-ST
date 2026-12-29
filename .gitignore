@@ -1,0 +1,35 @@
+# Byte-compiled / Python packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+
+# Environments & IDEs
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data, weights, caches & experiment outputs (not tracked in repo)
+data/
+biological_database/
+results/
+checkpoints/
+logs/
+lightning_logs/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+*.h5ad
+*.npy
+*.npz
+*.pkl
+*.tsv.gz

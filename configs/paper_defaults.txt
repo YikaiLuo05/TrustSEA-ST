@@ -1,0 +1,32 @@
+TrustSEA-ST paper defaults
+
+Method components:
+- Visual backbone: PathDINO
+- Spatial evidence allocation: center morphology, 5x5 neighboring microenvironment, global/regional state
+- Evidence correction: target-conditioned residual injection, strength 0.25
+- Biological prior scaffold: Gene2Vec, STRING, MSigDB, Gene Ontology
+- Reliability: model-agnostic gene-wise split conformal calibration
+
+Prior weights:
+- Gene2Vec: 0.2
+- STRING: 0.8
+- MSigDB: 0.2
+- Gene Ontology: 0.2
+
+Prior sparsification:
+- Similarity threshold: 0.282
+- HER2ST row-wise top-k: 75
+- DLPFC row-wise top-k: 39
+- cSCC row-wise top-k: 7
+
+Training:
+- Epochs: 400
+- Learning rate: 1e-5
+- Batch size: 1
+- Early stopping patience: 30
+- Expression reconstruction weight: 19.565
+- Spatial adjacency regularization weight: 0.317
+- PCC consistency weight: 1.684
+- Relative expression ranking weight: 0.664
+- ZINB weight: 0.053
+- Evidence auxiliary branch weight: 0.05
